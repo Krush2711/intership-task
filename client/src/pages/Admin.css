@@ -1,0 +1,105 @@
+.admin-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.login-form {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.admin-dashboard {
+    padding: 2rem 20px;
+}
+
+.admin-tabs {
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.admin-tabs button {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+.admin-tabs button.active {
+    background: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.properties-manager {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.add-property-form {
+    flex: 1;
+    min-width: 300px;
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.property-list {
+    flex: 2;
+    min-width: 300px;
+}
+
+.property-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.property-list th,
+.property-list td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.btn-small {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.btn-small.danger {
+    background: #e74c3c;
+}
+
+.lead-card {
+    background: #fff;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.lead-card h4 {
+    margin-bottom: 0.5rem;
+}
+
+.lead-card .date {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 0.5rem;
+}

@@ -1,0 +1,27 @@
+.properties-page {
+    padding: 2rem 20px;
+}
+
+.filters {
+    background-color: #eee;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border-radius: 5px;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filters input,
+.filters select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.filters button {
+    flex: 0;
+}

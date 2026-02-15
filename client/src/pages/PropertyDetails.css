@@ -1,0 +1,74 @@
+.property-details {
+    padding: 4rem 20px;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.details-content {
+    flex: 2;
+    min-width: 300px;
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    object-fit: cover;
+    max-height: 500px;
+}
+
+.info-tags {
+    margin: 1rem 0;
+}
+
+.tag {
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.tag.featured {
+    background: gold;
+    color: #000;
+}
+
+.inquiry-sidebar {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    height: fit-content;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.success-message {
+    text-align: center;
+    color: green;
+    padding: 2rem 0;
+}
